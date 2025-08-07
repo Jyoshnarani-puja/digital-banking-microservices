@@ -1,0 +1,13 @@
+# Ignore all sensitive property files in every microservice
+**/src/main/resources/application.properties
+
+# IDE and OS junk files
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+target/
+bin/
+.DS_Store
+Thumbs.db

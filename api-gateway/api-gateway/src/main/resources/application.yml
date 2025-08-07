@@ -1,0 +1,31 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+  cloud:
+    gateway:
+      routes:
+        - id: account-service
+          uri: http://localhost:8081
+          predicates:
+            - Path=/account/**
+        - id: balance-service
+          uri: http://localhost:8084
+          predicates:
+            - Path=/balance/**
+        - id: user-service
+          uri: http://localhost:8082
+          predicates:
+            - Path=/user/**
+        - id: transaction-service
+          uri: http://localhost:8083
+          predicates:
+            - Path=/transaction/**
+        - id: notification-service
+          uri: http://localhost:8085
+          predicates:
+            - Path=/notification/**
+        
