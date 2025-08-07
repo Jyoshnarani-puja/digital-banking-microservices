@@ -36,6 +36,7 @@ graph LR
     A --> D
     A --> E
     A --> F
+```
 Each service is decoupled, runs on its own port, and communicates via REST.
 
 🛠️ Tech Stack
